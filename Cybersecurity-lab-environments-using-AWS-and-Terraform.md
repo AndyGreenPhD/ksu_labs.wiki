@@ -1,4 +1,4 @@
-Introduction
+# Introduction
 
 The demand for cybersecurity professionals who can safeguard sensitive data and infrastructure is on the rise. In order to effectively meet this demand, cybersecurity professionals need to possess different types of technical skills. One of the most effective ways to provide these technical skills is through the use of hands-on lab exercises, combined with a training environment to practice in.  These environments can range in complexity from simple to complex, depending on the needs of the hands-on lab exercise being taught.  
 
