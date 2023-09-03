@@ -19,7 +19,7 @@ Students should take care to follow these steps in sequence. Failure to do so co
 3. Generate AWS keys
 4. Generate SSH keys
 
-## Lab specific activities
+## Lab specific activities (Done for each lab)
 1. Copy all lab-related Terraform files to your local system (done on a per-lab basis)
 2. Initalize Terraform module (done on a per-lab basis)
 3. Deploy the infrastructure (done on a per-lab basis)
