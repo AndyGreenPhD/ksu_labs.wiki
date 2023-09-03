@@ -1,1 +1,0 @@
-[Home](https://github.com/AndyGreenPhD/ksu_labs/wiki)
