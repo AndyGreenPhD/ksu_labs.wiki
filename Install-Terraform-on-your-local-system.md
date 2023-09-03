@@ -31,5 +31,3 @@ Installing Terraform is a fairly simple and straightforward process.  We will ou
 1. Follow the instructions for your specific Linux distribution on the [Terraform downloads page](https://www.terraform.io/downloads.html).
 2. Extract the downloaded archive to a directory in your system's PATH.
 3. Open a terminal and type _terraform version_ to verify that Terraform is installed and in your system's PATH.
-
-blah
