@@ -1,4 +1,4 @@
-# Introduction
+# Terraform overview
 
 Terraform is an "infrastructure as code" (IaC) tool developed by HashiCorp.  Terraform uses human-readable text-based configuration files to define and create both cloud and on-prem resources.  These configuration files can be created, viewed, and edited using a regular text editor.  You can learn more about Terraform by visiting [https://developer.hashicorp.com/terraform/intro](https://developer.hashicorp.com/terraform/intro)
 
