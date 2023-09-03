@@ -13,12 +13,15 @@ The steps for instantiating a cloud-based training environment are listed below.
 
 Students should take care to follow these steps in sequence. Failure to do so could result in unpredictable outcomes and result in the student being unable to instantiate the lab environment.
 
-1. Install Terraform on your Local system (Done once)
-2. Create AWS account (Done once)
-3. Generate AWS keys (Done once)
-4. Generate SSH keys (Done once)
-5. Copy all lab-related Terraform files to your local system (done on a per-lab basis)
-6. Initalize Terraform module (done on a per-lab basis)
-7. Deploy the infrastructure (done on a per-lab basis)
-8. Connect to the infrastructure (done on a per-lab basis)
-9. Destroy the infrastructure (done on a per-lab basis)
+## Initial setup (Done once)
+1. Install Terraform on your Local system
+2. Create AWS account
+3. Generate AWS keys
+4. Generate SSH keys
+
+## Lab specific activities
+1. Copy all lab-related Terraform files to your local system (done on a per-lab basis)
+2. Initalize Terraform module (done on a per-lab basis)
+3. Deploy the infrastructure (done on a per-lab basis)
+4. Connect to the infrastructure (done on a per-lab basis)
+5. Destroy the infrastructure (done on a per-lab basis)
