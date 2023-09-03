@@ -5,3 +5,5 @@
 2. [Install Terraform on your local system](https://github.com/AndyGreenPhD/ksu_labs/wiki/Install-Terraform-on-your-local-system)
 
     1. [Terraform overview](https://github.com/AndyGreenPhD/ksu_labs/wiki/Install-Terraform-on-your-local-system#terraform-overview)
+    2. [Installation steps](https://github.com/AndyGreenPhD/ksu_labs/wiki/Install-Terraform-on-your-local-system#installation-steps)
+        1. [Windows](https://github.com/AndyGreenPhD/ksu_labs/wiki/Install-Terraform-on-your-local-system#windows)
