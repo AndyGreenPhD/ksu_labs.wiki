@@ -6,7 +6,7 @@ Students must install the Terraform application on their local system as the fir
 
 Failure to properly install Terraform will result in students being unable to instantiate a cloud-based lab environment.
 
-Installing Terraform is a fairly simple and straightforward process.  We will outline the steps below for Windows, Mac, and Linux users.
+Installing Terraform is a fairly simple and straightforward process.  We will outline the steps below for Windows and Mac users.
 
 ## Installation steps
 
@@ -25,9 +25,3 @@ Installing Terraform is a fairly simple and straightforward process.  We will ou
 
 1. Use [Homebrew](https://brew.sh/) to install Terraform: brew install terraform
 2. Open a terminal and type _terraform version_ to verify that Terraform is installed and in your system's PATH.
-
-### Linux
-
-1. Follow the instructions for your specific Linux distribution on the [Terraform downloads page](https://www.terraform.io/downloads.html).
-2. Extract the downloaded archive to a directory in your system's PATH.
-3. Open a terminal and type _terraform version_ to verify that Terraform is installed and in your system's PATH.
