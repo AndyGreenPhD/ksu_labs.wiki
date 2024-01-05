@@ -14,9 +14,9 @@ Installing Terraform is a fairly simple and straightforward process.  We will ou
 
 1. Download the appropriate package for your system from the [Terraform downloads page](https://www.terraform.io/downloads.html).
 2. Extract the downloaded archive to $HOME\terraform.
-3. Open a command prompt and run cd terraform
-4. Type _./terraform version_ to verify that Terraform is installed and in your system's PATH.
-5. Open the Windows start menu and type "Environment Variables".
+3. Open a command prompt and type _cd terraform_ to change your location into the directory you just created
+4. Type _terraform version_ to verify that Terraform is installed
+5. Open the Windows start menu and type "Environment Variables"
 6. Choose "Edit the system environment variables".
 7. Click on the "Environment Variables" button.
 8. Modify the PATH variable to include the $HOME\terraform directory
