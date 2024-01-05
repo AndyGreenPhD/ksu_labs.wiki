@@ -10,7 +10,7 @@ Installing Terraform is a fairly simple and straightforward process.  We will ou
 
 ## Installation steps
 
-### Windows (tutorial video available at [this location](https://mediaspace.kennesaw.edu/media/Terraform+install+-+Windows/1_ppeuwni7)
+### Windows (tutorial video available at [this location](https://mediaspace.kennesaw.edu/media/Terraform+install+-+Windows/1_ppeuwni7))
 
 1. Download the appropriate package for your system from the [Terraform downloads page](https://www.terraform.io/downloads.html).
 2. Extract the downloaded archive to $HOME\terraform.
